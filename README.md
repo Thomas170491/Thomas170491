@@ -1,6 +1,6 @@
 # Thomas Papas
 
-**Cybersecurity Analyst | SOC / DFIR | IAM | Security Monitoring**
+**Cybersecurity Analyst & Security Services | SOC · DFIR · IAM · Training · Audit · Tool Deployment**
 
 Geneva, Switzerland  
 CompTIA Security+ certified  
@@ -12,6 +12,16 @@ I am transitioning from mathematics teaching into cybersecurity, with a practica
 My portfolio is built around hands-on labs and projects that demonstrate how I investigate events, document findings, build detections, work with identity systems, and automate technical tasks.
 
 ---
+## 🛡️ Security Services
+
+- **Training**: security awareness talks and workshops for teams and the general public (FR/EN)
+  → [Article: The Hidden Mathematics of Encryption](https://www.gbnews.ch/numbers-vs-attackers-the-hidden-mathematics-of-encryption/)
+- **Audit**: network reconnaissance, vulnerability assessment, hardening recommendations
+  → [network-recon-toolkit](https://github.com/Thomas170491/network-recon-toolkit)
+- **Personalized tool deployment**: IAM, SIEM/monitoring, password management
+  → [enterprise-iam-lab](https://github.com/Thomas170491/enterprise-iam-lab) · [SIEM-Lab](https://github.com/Thomas170491/SIEM-Lab)
+
+📩 Contact: https://www.linkedin.com/in/thomas-papas/
 
 ## Featured Cybersecurity Projects
 
