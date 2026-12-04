@@ -1,6 +1,6 @@
 # Thomas Papas
 
-**Junior Cybersecurity Analyst | SOC / DFIR | IAM | Security Monitoring**
+**Cybersecurity Analyst | SOC / DFIR | IAM | Security Monitoring**
 
 Geneva, Switzerland  
 CompTIA Security+ certified  
